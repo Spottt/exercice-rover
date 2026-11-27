@@ -11,7 +11,7 @@
     - L'historique de tes prompts si tu peux l'exporter (Cursor, Claude Code, chat logs) — sinon des commits bien descriptifs suffisent.
 - Ça ne devrait pas te prendre plus de **2 à 3 heures** au total. **Le test est calibré pour que tu ne puisses pas tout faire** — c'est volontaire (voir section arbitrage).
 - Ne t'inquiète pas si tu ne finis pas à temps, on sait que ce n'est pas forcément évident de trouver du temps libre ! Envoie-nous simplement ce que tu as fait et quelques phrases sur ce que tu aurais ajouté ensuite.
-- Mets ton code en ligne et envoie-nous le lien GitHub/GitLab.
+- Le rendu se fait par pull request sur le dépôt que nous avons créé pour toi (voir « Rendu » en bas de page).
 
 ---
 
@@ -101,3 +101,18 @@ Tu peux évidemment combiner (ex : sphérique + animé), mais attention à livre
 - **La pertinence de ta modélisation** sur les axes techniques que tu choisis (surtout si tu prends le sphérique ou le multi-rovers).
 
 Ce qu'on **ne regarde pas** : le nombre de lignes, la beauté des textures, le nombre de features livrées. Mieux vaut livrer 1 axe bien fait que 3 axes bancals.
+
+---
+
+## Rendu
+
+Le lien reçu dans notre e-mail pointe vers **un dépôt créé pour toi**, sous un nom anonyme.
+
+1. Forke ce dépôt sur ton compte GitHub (bouton « Fork »).
+2. Travaille dans ton fork, avec des commits au fil de l'eau.
+3. Avant l'échéance indiquée dans notre e-mail, ouvre une **pull request de ton fork vers ce dépôt** : c'est ton rendu.
+
+À réception, nous repassons le dépôt en privé. Pense alors à supprimer ton fork ou à le passer en privé.
+
+Lors de l'entretien technique, tu nous présenteras tes choix, puis nous te demanderons une évolution à traiter en direct
+avec ton agent, écran partagé. Garde donc ton environnement prêt.
